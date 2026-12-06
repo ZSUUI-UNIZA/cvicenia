@@ -34,7 +34,7 @@ Príkazy, ktoré na cvičeniach používame (Jupyter, NumPy, pandas, scikit-lear
 | 6 | Stromy a náhodné lesy | 2D „mesiace“ → diagnostika stroja | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv06_stromy_a_lesy/cv06_stromy_a_lesy.ipynb) |
 | 7 | SVM | 2D body → čítačka PSČ | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv07_svm/cv07_svm.ipynb) |
 | 8 | Zhlukovanie a GMM | 2D zhluky → samohlásky bez označení | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv08_zhlukovanie/cv08_zhlukovanie.ipynb) |
-| 9 | Úvod do neurónových sietí | XOR → prijímač 16-QAM | pripravuje sa |
+| 9 | Úvod do neurónových sietí | XOR → prijímač 16-QAM | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv09_neuronove_siete/cv09_neuronove_siete.ipynb) |
 | 10 | Hlboké učenie | číslice → signál mobilu | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv10_hlboke_ucenie/cv10_hlboke_ucenie.ipynb) |
 | 11 | Siete v praxi | konvolúcia a pozornosť → autoenkodér | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv11_siete_v_praxi/cv11_siete_v_praxi.ipynb) |
 | 12 | Pokročilé a moderné modely | jazykový model z rozprávok → EKG v hodinkách | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv12_moderne_modely/cv12_moderne_modely.ipynb) |
