@@ -31,7 +31,7 @@ Príkazy, ktoré na cvičeniach používame (Jupyter, NumPy, pandas, scikit-lear
 | 3 | kNN a metriky | číslice a 2D body → detektor pádu | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv03_knn_a_metriky/cv03_knn_a_metriky.ipynb) |
 | 4 | Lineárna a logistická regresia | body a kosatce → signál Wi-Fi a vzdialenosť | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv04_regresia/cv04_regresia.ipynb) |
 | 5 | Pravdepodobnosť a Bayes | test na chorobu, spam → samohlásky | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv05_bayes/cv05_bayes.ipynb) |
-| 6 | Stromy a náhodné lesy | 2D „mesiace“ → diagnostika stroja | pripravuje sa |
+| 6 | Stromy a náhodné lesy | 2D „mesiace“ → diagnostika stroja | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv06_stromy_a_lesy/cv06_stromy_a_lesy.ipynb) |
 | 7 | SVM | 2D body → čítačka PSČ | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv07_svm/cv07_svm.ipynb) |
 | 8 | Zhlukovanie a GMM | 2D zhluky → samohlásky bez označení | pripravuje sa |
 | 9 | Úvod do neurónových sietí | XOR → prijímač 16-QAM | pripravuje sa |
