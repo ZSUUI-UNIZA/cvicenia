@@ -29,7 +29,7 @@ Príkazy, ktoré na cvičeniach používame (Jupyter, NumPy, pandas, scikit-lear
 | 1 | Od pravidla k učeniu | kosatce Iris → mobil: beží človek? | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv01_od_pravidla_k_uceniu/cv01_od_pravidla_k_uceniu.ipynb) |
 | 2 | Dáta a ich príprava | tučniaky → inteligentná budova | pripravuje sa |
 | 3 | kNN a metriky | číslice a 2D body → detektor pádu | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv03_knn_a_metriky/cv03_knn_a_metriky.ipynb) |
-| 4 | Lineárna a logistická regresia | body a kosatce → signál Wi-Fi a vzdialenosť | pripravuje sa |
+| 4 | Lineárna a logistická regresia | body a kosatce → signál Wi-Fi a vzdialenosť | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv04_regresia/cv04_regresia.ipynb) |
 | 5 | Pravdepodobnosť a Bayes | test na chorobu, spam → samohlásky | pripravuje sa |
 | 6 | Stromy a náhodné lesy | 2D „mesiace“ → diagnostika stroja | pripravuje sa |
 | 7 | SVM | 2D body → čítačka PSČ | pripravuje sa |
