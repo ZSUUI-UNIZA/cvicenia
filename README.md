@@ -35,9 +35,9 @@ Príkazy, ktoré na cvičeniach používame (Jupyter, NumPy, pandas, scikit-lear
 | 7 | SVM | 2D body → čítačka PSČ | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv07_svm/cv07_svm.ipynb) |
 | 8 | Zhlukovanie a GMM | 2D zhluky → samohlásky bez označení | pripravuje sa |
 | 9 | Úvod do neurónových sietí | XOR → prijímač 16-QAM | pripravuje sa |
-| 10 | Hlboké učenie | číslice → signál mobilu | pripravuje sa |
+| 10 | Hlboké učenie | číslice → signál mobilu | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv10_hlboke_ucenie/cv10_hlboke_ucenie.ipynb) |
 | 11 | Siete v praxi | konvolúcia a pozornosť → autoenkodér | pripravuje sa |
-| 12 | Pokročilé a moderné modely | jazykový model z rozprávok → EKG v hodinkách | pripravuje sa |
+| 12 | Pokročilé a moderné modely | jazykový model z rozprávok → EKG v hodinkách | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv12_moderne_modely/cv12_moderne_modely.ipynb) |
 
 ## Pravidlá
 - Úlohy riešte sami. Riešenia nie sú súčasťou repozitára; kontrola v notebooku vám povie, či ste na dobrej ceste,
