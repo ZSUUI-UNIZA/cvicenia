@@ -24,7 +24,7 @@ jupyter lab
 
 | Týždeň | Cvičenie | Od princípu k praxi | Notebook |
 |---|---|---|---|
-| 1 | Od pravidla k učeniu | kosatce Iris → mobil: beží človek? | pripravuje sa |
+| 1 | Od pravidla k učeniu | kosatce Iris → mobil: beží človek? | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv01_od_pravidla_k_uceniu/cv01_od_pravidla_k_uceniu.ipynb) |
 | 2 | Dáta a ich príprava | tučniaky → inteligentná budova | pripravuje sa |
 | 3 | kNN a metriky | číslice a 2D body → detektor pádu | pripravuje sa |
 | 4 | Lineárna a logistická regresia | body a kosatce → signál Wi-Fi a vzdialenosť | pripravuje sa |
