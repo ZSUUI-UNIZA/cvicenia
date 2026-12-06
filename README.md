@@ -30,7 +30,7 @@ Príkazy, ktoré na cvičeniach používame (Jupyter, NumPy, pandas, scikit-lear
 | 2 | Dáta a ich príprava | tučniaky → inteligentná budova | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv02_data_a_priprava/cv02_data_a_priprava.ipynb) |
 | 3 | kNN a metriky | číslice a 2D body → detektor pádu | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv03_knn_a_metriky/cv03_knn_a_metriky.ipynb) |
 | 4 | Lineárna a logistická regresia | body a kosatce → signál Wi-Fi a vzdialenosť | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv04_regresia/cv04_regresia.ipynb) |
-| 5 | Pravdepodobnosť a Bayes | test na chorobu, spam → samohlásky | pripravuje sa |
+| 5 | Pravdepodobnosť a Bayes | test na chorobu, spam → samohlásky | [Otvoriť v Colabe](https://colab.research.google.com/github/ZSUUI-UNIZA/cvicenia/blob/main/cv05_bayes/cv05_bayes.ipynb) |
 | 6 | Stromy a náhodné lesy | 2D „mesiace“ → diagnostika stroja | pripravuje sa |
 | 7 | SVM | 2D body → čítačka PSČ | pripravuje sa |
 | 8 | Zhlukovanie a GMM | 2D zhluky → samohlásky bez označení | pripravuje sa |
