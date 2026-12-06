@@ -1,0 +1,46 @@
+# Cvičenia ZSUUI – Základy strojového učenia a umelej inteligencie
+
+Cvičenia k predmetu ZSUUI na Fakulte elektrotechniky a informačných technológií Žilinskej univerzity v Žiline (FEIT UNIZA).
+Každý týždeň má jeden Jupyter notebook, ktorý precvičuje prednášku daného týždňa: najprv princíp metódy na jednoduchých
+dátach, potom praktický problém z elektrotechniky a informatiky.
+
+## Ako začať
+
+1. V tabuľke nižšie kliknite na **Otvoriť v Colabe** pri svojom týždni (stačí účet Google, nič neinštalujete).
+2. V Colabe dajte **Súbor → Uložiť kópiu na Disk**, aby ste si svoju prácu uložili.
+3. Bunky spúšťajte zhora nadol (`Shift + Enter`). Dáta si notebook pripraví sám.
+4. Na konci notebooku uvidíte, koľko percent úloh sa vám podarilo. Je to **sebakontrola**: do známky sa nepočíta
+   a nikam sa neposiela.
+
+Lokálne (Python 3.11 alebo novší):
+```
+git clone https://github.com/ZSUUI-UNIZA/cvicenia.git
+cd cvicenia
+pip install -r requirements.txt
+jupyter lab
+```
+
+## Týždne
+
+| Týždeň | Cvičenie | Od princípu k praxi | Notebook |
+|---|---|---|---|
+| 1 | Od pravidla k učeniu | kosatce Iris → mobil: beží človek? | pripravuje sa |
+| 2 | Dáta a ich príprava | tučniaky → inteligentná budova | pripravuje sa |
+| 3 | kNN a metriky | číslice a 2D body → detektor pádu | pripravuje sa |
+| 4 | Lineárna a logistická regresia | body a kosatce → signál Wi-Fi a vzdialenosť | pripravuje sa |
+| 5 | Pravdepodobnosť a Bayes | test na chorobu, spam → samohlásky | pripravuje sa |
+| 6 | Stromy a náhodné lesy | 2D „mesiace“ → diagnostika stroja | pripravuje sa |
+| 7 | SVM | 2D body → čítačka PSČ | pripravuje sa |
+| 8 | Zhlukovanie a GMM | 2D zhluky → samohlásky bez označení | pripravuje sa |
+| 9 | Úvod do neurónových sietí | XOR → prijímač 16-QAM | pripravuje sa |
+| 10 | Hlboké učenie | číslice → signál mobilu | pripravuje sa |
+| 11 | Siete v praxi | konvolúcia a pozornosť → autoenkodér | pripravuje sa |
+| 12 | Pokročilé a moderné modely | jazykový model z rozprávok → EKG v hodinkách | pripravuje sa |
+
+## Pravidlá
+- Úlohy riešte sami. Riešenia nie sú súčasťou repozitára; kontrola v notebooku vám povie, či ste na dobrej ceste,
+  ale správnu odpoveď neprezradí.
+- Dáta v cvičeniach sú simulované, ak nie je uvedené inak (číslice a obrázky zo scikit-learn, tučniaky Palmer – CC0).
+- Chyby a otázky hláste vyučujúcemu na cvičení alebo cez *Issues* v tomto repozitári.
+
+© 2026 Maroš Jakubec, FEIT UNIZA.

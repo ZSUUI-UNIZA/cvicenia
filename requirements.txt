@@ -1,0 +1,10 @@
+# Cvicenia zo strojoveho ucenia (Python 3.11+; scikit-learn 1.9, pandas 3 a scipy 1.17 starsi Python nepodporuju)
+# Overene s: Python 3.13.1, numpy 2.2.6, pandas 3.0.3, matplotlib 3.10.9, scipy 1.17.1, scikit-learn 1.9.1
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+scipy>=1.11
+scikit-learn>=1.9,<1.10   # cisla v skriptach su z verzie 1.9 (overene s 1.9.1; GroupKFold a boosting sa medzi verziami menia)
+jupyterlab>=4.0
+# volitelne pre bonusy s hlbokymi sietami (a pre nasledujuci predmet):
+# torch>=2.2
