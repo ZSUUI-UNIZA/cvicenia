@@ -20,6 +20,8 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
+Príkazy, ktoré na cvičeniach používame (Jupyter, NumPy, pandas, scikit-learn), sú na jednom mieste v [ťaháku](TAHAK.md).
+
 ## Týždne
 
 | Týždeň | Cvičenie | Od princípu k praxi | Notebook |
